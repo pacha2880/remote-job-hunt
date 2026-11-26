@@ -1,0 +1,16 @@
+# <ats>:<slug>, one per line. Companies known to post remote roles; check eligibility per offer.
+greenhouse:gitlab
+greenhouse:automatticcareers
+greenhouse:grafanalabs
+greenhouse:elastic
+greenhouse:mongodb
+greenhouse:wizeline
+ashby:supabase
+ashby:posthog
+ashby:zapier
+ashby:n8n
+ashby:sentry
+ashby:clickhouse
+ashby:langchain
+lever:toptal
+lever:jobgether

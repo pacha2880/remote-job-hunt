@@ -8,18 +8,12 @@
 | **Unclear** | Only "Remote"; time zone requirement but no country; the hiring entity is a staffing company | Keep only if the person agreed, mark "unverified", and check the employer's page or the form's country list |
 | **Excluded** | "US only", "must be authorized to work in the US", "must be based in", "security clearance", "EU only", payroll in one country, an office city with "hybrid" | Drop and note why |
 
-## Checks that catch most mistakes
-
-1. Read the employer's page, not only the board. Boards summarise eligibility wrongly and keep closed
-   offers.
-2. Look at the application form's country list. If the person's country is missing, the offer is
-   probably not for them; choose "Other" only when the posting says it hires there.
-3. Read the whole posting for hidden limits: "excluding Brazil", "must overlap 8 hours with PST",
-   "candidates without remote experience with US/UK companies will not be considered".
-4. Staffing agencies hide the end client. Note it in the tracker; ask the client's name in the first
-   call.
-5. Treat "years of experience" as a soft filter: one or two years short is fine to apply for at levels
-   B and C; five years short is not.
+- If the person's country is missing from the form's country list, the offer is probably not for them;
+  choose "Other" only when the posting says it hires there.
+- Read the whole posting for hidden limits: "excluding Brazil", "must overlap 8 hours with PST",
+  "candidates without remote experience with US/UK companies will not be considered".
+- Staffing agencies hide the end client. Note it in the tracker; ask the client's name in the first call.
+- "Years of experience" is a soft filter: one or two years short is fine at levels B and C; five is not.
 
 ## Salary
 

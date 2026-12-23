@@ -1,7 +1,7 @@
 # Where to search
 
-Prefer public JSON APIs and RSS feeds over scraping pages. All of these worked without a key in
-November 2026; check them again if one returns nothing.
+Prefer these public JSON APIs and RSS feeds over scraping pages. No key needed (checked December 2026).
+`scripts/fetch_boards.py` covers all the boards; `scripts/fetch_ats.py` covers Greenhouse, Ashby and Lever, not Workable.
 
 ## Job boards
 
@@ -16,8 +16,7 @@ November 2026; check them again if one returns nothing.
 
 ## Company career pages (ATS)
 
-Many companies publish their openings through an ATS with a public API. Build a list of company slugs
-that hire remotely and query them directly:
+Build a list of company slugs that hire remotely (format in `scripts/companies.example.txt`):
 
 | ATS | Endpoint |
 |---|---|
@@ -36,9 +35,8 @@ slug or a different ATS.
 - AI training and evaluation platforms (paid per task or per hour; they value competition records,
   domain expertise and English).
 - The person's own networks: university, competitive programming, open source, former colleagues.
-  A referral beats ten cold applications.
 
 ## Keep a copy
 
 Save each posting's text when you shortlist it (`ofertas/<company>-<role>.txt`). Postings disappear,
-and you will need the text for the cover note, the interview and to check what you claimed.
+and the text is needed for the cover note, the interview and to check what was claimed.
